@@ -41,20 +41,22 @@ Claude 앱에서는 스킬 폴더를 zip으로 묶어 **설정 → 스킬**에�
 | [public-data-api](skills/public-data-api/SKILL.md) | 공공데이터포털(data.go.kr) Open API를 호출하는 코드를 짜거나 인증키·응답 오류를 해결할 때 사용한다. |
 <!-- SKILLS:END -->
 
+각 스킬 폴더의 `examples.md`에 그 스킬을 적용한 전후 비교 예시가 있습니다.
+
 ## 만들어 주세요 (스킬 요청)
 
-아래는 아직 없는 스킬입니다. **하나 골라서 PR 하나로 끝낼 수 있어요.** 👉 [기여 가이드](./CONTRIBUTING.md)
+아래는 아직 없는 스킬입니다. **하나 골라서 PR 하나로 끝낼 수 있어요.** 항목마다 `good first issue` 이슈가 있습니다. 👉 [기여 가이드](./CONTRIBUTING.md)
 
-- [ ] `hwp-handling` — HWP/HWPX 문서 다루기 가이드
-- [ ] `tistory-post` — 티스토리 글 구조와 SEO
-- [ ] `kakao-alimtalk-copy` — 알림톡 템플릿 심사 통과 문구
-- [ ] `korean-resume` — 한국식 이력서·자기소개서 항목별 작성
-- [ ] `korean-tax-basics` — 종합소득세·부가세 신고 일정과 서류 체크리스트
-- [ ] `korean-privacy-notice` — 개인정보 처리방침 초안 구조
-- [ ] `naver-smartstore-listing` — 스마트스토어 상품명·상세페이지
-- [ ] `korean-legal-date` — 법정 기한·영업일 계산 규칙
-- [ ] `korean-subtitle-style` — 유튜브 한글 자막 길이·줄바꿈 규칙
-- [ ] `korean-gov-form` — 정부24·홈택스 서식 작성 도우미
+- [ ] [`hwp-handling`](../../issues/1) — HWP/HWPX 문서 다루기 가이드
+- [ ] [`tistory-post`](../../issues/2) — 티스토리 글 구조와 SEO
+- [ ] [`kakao-alimtalk-copy`](../../issues/3) — 알림톡 템플릿 심사 통과 문구
+- [ ] [`korean-resume`](../../issues/4) — 한국식 이력서·자기소개서 항목별 작성
+- [ ] [`korean-tax-basics`](../../issues/5) — 종합소득세·부가세 신고 일정과 서류 체크리스트
+- [ ] [`korean-privacy-notice`](../../issues/6) — 개인정보 처리방침 초안 구조
+- [ ] [`naver-smartstore-listing`](../../issues/7) — 스마트스토어 상품명·상세페이지
+- [ ] [`korean-legal-date`](../../issues/8) — 법정 기한·영업일 계산 규칙
+- [ ] [`korean-subtitle-style`](../../issues/9) — 유튜브 한글 자막 길이·줄바꿈 규칙
+- [ ] [`korean-gov-form`](../../issues/10) — 정부24·홈택스 서식 작성 도우미
 
 원하는 스킬이 목록에 없으면 [스킬 요청 이슈](../../issues/new?template=skill-request.yml)를 열어주세요.
 
