@@ -7,7 +7,7 @@
 > English summary at the bottom.
 
 [![validate](https://github.com/hodufaf/korean-claude-skills/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
-![skills](https://img.shields.io/badge/skills-6-blue)
+![skills](https://img.shields.io/badge/skills-7-blue)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](./CONTRIBUTING.md)
 
 ---
@@ -37,6 +37,7 @@ Claude 앱에서는 스킬 폴더를 zip으로 묶어 **설정 → 스킬**에�
 | [korean-commit-convention](skills/korean-commit-convention/SKILL.md) | 한국어 커밋 메시지, PR 설명, 이슈를 일관된 규칙으로 작성할 때 사용한다. |
 | [korean-number-date-format](skills/korean-number-date-format/SKILL.md) | 금액, 날짜, 전화번호, 주소, 단위를 한국 표기 관례에 맞게 쓰거나 변환할 때 사용한다. |
 | [korean-spelling-review](skills/korean-spelling-review/SKILL.md) | 한국어 글의 맞춤법, 띄어쓰기, 외래어 표기, 어색한 번역투를 검수하고 고칠 때 사용한다. |
+| [korean-subtitle-style](skills/korean-subtitle-style/SKILL.md) | 유튜브 영상이나 쇼츠용 한글 자막을 쓰거나 기존 SRT의 문구와 줄바꿈을 다듬을 때 사용한다. |
 | [naver-blog-seo](skills/naver-blog-seo/SKILL.md) | 네이버 블로그 검색 노출을 노린 글의 제목, 구조, 키워드 배치를 기획하거나 검수할 때 사용한다. |
 | [public-data-api](skills/public-data-api/SKILL.md) | 공공데이터포털(data.go.kr) Open API를 호출하는 코드를 짜거나 인증키·응답 오류를 해결할 때 사용한다. |
 <!-- SKILLS:END -->
@@ -55,7 +56,6 @@ Claude 앱에서는 스킬 폴더를 zip으로 묶어 **설정 → 스킬**에�
 - [ ] [`korean-privacy-notice`](../../issues/6) — 개인정보 처리방침 초안 구조
 - [ ] [`naver-smartstore-listing`](../../issues/7) — 스마트스토어 상품명·상세페이지
 - [ ] [`korean-legal-date`](../../issues/8) — 법정 기한·영업일 계산 규칙
-- [ ] [`korean-subtitle-style`](../../issues/9) — 유튜브 한글 자막 길이·줄바꿈 규칙
 - [ ] [`korean-gov-form`](../../issues/10) — 정부24·홈택스 서식 작성 도우미
 
 원하는 스킬이 목록에 없으면 [스킬 요청 이슈](../../issues/new?template=skill-request.yml)를 열어주세요.
